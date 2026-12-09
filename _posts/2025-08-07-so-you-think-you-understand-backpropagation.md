@@ -17,9 +17,32 @@ I'll assume some basic knowledge in linear algebra, and expect you to know what 
 While backpropagation has a formal definition, it is very common to confuse it with the whole deep learning training process. As a result, the first section is dedicated for definitions.
 
 # Background
+## Optimization 
+You're developing a robotic lifeguard.  
+
+The robot sits in his charging station on the shore and scouts the sea for drowning people.  
+
+When he detects one, we want it to take the fastest path from the charging station to the drowning person.  
+
+The naive solution is the straight line between the robot and the drowning person, which is the shortest path. However, the robot swims in water slower  he runs/drives on land.
+Therefore, it is faster to
+
+We'll passing the x-axis to the
+
+
+
+
+
+
+
+
+
+
+
+
 We first need to understand some terms.
 ## Optimization is intelligence
-Let's start with a problem.
+
 
 
 

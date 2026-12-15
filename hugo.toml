@@ -1,0 +1,21 @@
+baseURL = "https://arifr1234.github.io/blog/"
+locale = "en-us"
+title = "Blog"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"
+  math = true
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [["$$", "$$"], ["\\[", "\\]"]]
+          inline = [["$", "$"], ["\\(", "\\)"]]
